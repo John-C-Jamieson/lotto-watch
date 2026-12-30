@@ -1,15 +1,12 @@
 {
   "health": {
-    "lotto_max_failures": 1,
+    "lotto_max_failures": 0,
     "super_draw_failures": 0
   },
-  "last_run": "2026-12-29T15:48:11-05:00",
+  "last_run": "2026-12-30T18:21:23-05:00",
   "lotto_max": {
-    "capped": true,
-    "last_cap_draw": "2026-12-29",
-    "last_draw": "2026-12-29",
-    "last_jackpot": 90000000,
-    "warned": true
+    "last_draw": "2027-01-01",
+    "last_jackpot": 20000000
   },
   "super_draws": {
     "announced": [
